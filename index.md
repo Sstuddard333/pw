@@ -10,4 +10,4 @@ Select a link below to view projects and notes:
 ## Projects / Presentations
 * **[FIND A GENE Project](./Find-a-gene-pt.2.pdf)** 
 * **[Impact of Macronutrient Composition on Thermal Tolerance in Cellar Spiders](./spider_presentation.pdf)**
-* **[Mechanisms Regulating Leaf Fomration and Meristem Size in Arabidopsis Thaliana](./arabidopsis_poster.pdf)**
+* **[Mechanisms Regulating Leaf Formation and Meristem Size in Arabidopsis Thaliana](./arabidopsis_poster.pdf)**
