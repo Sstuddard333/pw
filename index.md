@@ -8,6 +8,6 @@ Select a link below to view projects and notes:
 * **[BIMM 121: Microbiology Lab]
 
 ## Projects / Presentations
-* **[FIND A GENE Project](./Find-a-gene-pt.2.pdf)** — *(Coming soon / link to your next class file)*
-* **[Impact of Macronutrient Composition on Thermal Tolerance in Cellar Spiders](./
-* **[Mechanisms Regulating Leaf Fomration and Meristem Size in Arabidopsis Thaliana](./
+* **[FIND A GENE Project](./Find-a-gene-pt.2.pdf)** 
+* **[Impact of Macronutrient Composition on Thermal Tolerance in Cellar Spiders](./spider_presentation.pdf)**
+* **[Mechanisms Regulating Leaf Fomration and Meristem Size in Arabidopsis Thaliana](./arabidopsis_poster.pdf)**
